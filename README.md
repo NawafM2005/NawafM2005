@@ -12,7 +12,7 @@ I'm a CS student at Toronto Metropolitan University (CGPA 4.10/4.33, Dean's List
 - 📚 Currently pursuing the <b>AWS Certified Solutions Architect – Associate (SAA-C03)</b>
 - 📫 How to reach me: **nawaf.mahmood2005@gmail.com**
 
-<a href="https://nawafm.ca" target="_blank" rel="noreferrer">nawafm.ca</a>
+<a href="https://nawafm.ca" target="_blank" rel="noreferrer">Personal Website: nawafm.ca</a>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
