@@ -6,6 +6,7 @@ I'm a CS student at Toronto Metropolitan University (CGPA 4.10/4.33, Dean's List
 </p>
 
 - 💼 Interning at **Sanofi** — building an internal agent-observability tool for the a Talk to Data platform, and automated ETL pipelines powering React/Power BI dashboards
+- ⚛️ Building <b>Quircuit</b>, a visual quantum computing platform where students learn by building circuits in the browser: guided lessons, a live simulator and graded practice problems. Live at [quircuit.com](https://quircuit.com)
 - 🚀 Built <b>VisualBuild</b>, a multi-tenant AI SaaS with a companion iOS app — live at [visualbuild.ca](https://visualbuild.ca)
 - 🎓 Built <b>TMU Pulse</b>, an academic planning platform serving 1,000+ students — live at [tmupulse.ca](https://tmupulse.ca)
 - 🏆 1st Place, Sanofi × Snowflake Hackathon — built <b>RepPal</b>
